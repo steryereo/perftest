@@ -1,0 +1,21 @@
+{
+  "name": "perftest",
+  "version": "1.0.0",
+  "description": "Playwright performance testing script for mobile devices",
+  "main": "perf-test.js",
+  "scripts": {
+    "test": "node perf-test.js",
+    "install-browsers": "npx playwright install"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "keywords": [
+    "playwright",
+    "performance",
+    "mobile",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
